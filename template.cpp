@@ -1,3 +1,4 @@
+// URL: https://github.com/smizu-clang/ac-templates/blob/main/template.cpp
 #include <atcoder/all>
 import std;
 using namespace std;
